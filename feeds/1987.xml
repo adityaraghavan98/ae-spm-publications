@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>AE-SPM publications 1987</title>
+<link>https://ae-spm.labs.utk.edu/publications/</link>
+<description>Publications of the AE-SPM group (Sergei V. Kalinin), built daily from OpenAlex.</description>
+<lastBuildDate>Mon, 28 Dec 2026 20:06:34 +0000</lastBuildDate>
+<item><title>Investigation of quasi-cw lasing due to a self-terminating transition of the calcium atom in a hollow-cathode discharge</title><link>https://doi.org/10.1070/qe1987v017n11abeh010847</link><guid isPermaLink="false">https://openalex.org/W2065789797</guid><pubDate>Mon, 30 Nov 1987 12:00:00 +0000</pubDate><dc:creator>В. М. Батенин, Sergei V. Kalinin, И. И. Климовский et al.</dc:creator><description>В. М. Батенин, Sergei V. Kalinin, И. И. Климовский, K M Ospanov. Soviet Journal of Quantum Electronics 17(11), 1378-1381. 1987.</description></item>
+</channel>
+</rss>

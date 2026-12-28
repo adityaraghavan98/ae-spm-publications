@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>AE-SPM publications 1959</title>
+<link>https://ae-spm.labs.utk.edu/publications/</link>
+<description>Publications of the AE-SPM group (Sergei V. Kalinin), built daily from OpenAlex.</description>
+<lastBuildDate>Mon, 28 Dec 2026 20:06:34 +0000</lastBuildDate>
+<item><title>The stability of periodic motions in the case of two zero roots</title><link>https://doi.org/10.1016/0021-8928(59)90145-5</link><guid isPermaLink="false">https://openalex.org/W2331719737</guid><pubDate>Thu, 01 Jan 1959 12:00:00 +0000</pubDate><dc:creator>Sergei V. Kalinin</dc:creator><description>Sergei V. Kalinin. Journal of Applied Mathematics and Mechanics 23(5), 1393-1397. 1959.</description></item>
+</channel>
+</rss>

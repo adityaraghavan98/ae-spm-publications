@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>AE-SPM publications 2027</title>
+<link>https://ae-spm.labs.utk.edu/publications/</link>
+<description>Publications of the AE-SPM group (Sergei V. Kalinin), built daily from OpenAlex.</description>
+<lastBuildDate>Mon, 28 Dec 2026 20:06:34 +0000</lastBuildDate>
+<item><title>LLM-guided hypothesis learning from autonomous scanning probe microscopy experiments</title><link>https://doi.org/10.1039/d6dd00632a</link><guid isPermaLink="false">https://openalex.org/W7160838422</guid><pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate><dc:creator>Boris N. Slautin, Utkarsh Pratiush, Yu Liu et al.</dc:creator><description>Boris N. Slautin, Utkarsh Pratiush, Yu Liu, Kamyar Barakati, Sergei V. Kalinin. Digital Discovery. 2027.</description></item>
+</channel>
+</rss>

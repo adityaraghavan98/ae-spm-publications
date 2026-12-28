@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>AE-SPM publications 1996</title>
+<link>https://ae-spm.labs.utk.edu/publications/</link>
+<description>Publications of the AE-SPM group (Sergei V. Kalinin), built daily from OpenAlex.</description>
+<lastBuildDate>Mon, 28 Dec 2026 20:06:34 +0000</lastBuildDate>
+<item><title>Visible spectra of fractal particles in colloidal solutions</title><link>https://doi.org/10.1016/0009-2614(96)01099-8</link><guid isPermaLink="false">https://openalex.org/W1972944061</guid><pubDate>Fri, 01 Nov 1996 12:00:00 +0000</pubDate><dc:creator>Alexey A. Vertegel, Sergei V. Kalinin, N.N. Oleynikov et al.</dc:creator><description>Alexey A. Vertegel, Sergei V. Kalinin, N.N. Oleynikov, Yu. D. Tret’yakov. Chemical Physics Letters 262(3-4), 455-459. 1996.</description></item>
+</channel>
+</rss>
