@@ -196,7 +196,7 @@ def main():
             works = json.load(f)["results"]
     else:
         works = fetch_all()
-    min_year = int(os.environ.get("MIN_YEAR", "1995"))
+    min_year = int(os.environ.get("MIN_YEAR", "2024"))
     excluded = set()
     if os.path.exists("exclude.txt"):
         with open("exclude.txt", encoding="utf-8") as f:

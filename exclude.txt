@@ -1,4 +1,4 @@
 # OpenAlex IDs of papers wrongly credited to Sergei V. Kalinin.
 # Add one ID per line (from feeds/papers.json, or the openalex.org link) to hide a paper.
-# Papers before MIN_YEAR (1995) are hidden automatically.
+# Papers before MIN_YEAR (2024) are hidden automatically.
 https://openalex.org/W160627245  # The investigation of electromagnetic precursors to earthquakes in Arme
