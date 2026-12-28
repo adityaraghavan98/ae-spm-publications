@@ -196,7 +196,18 @@ def main():
             works = json.load(f)["results"]
     else:
         works = fetch_all()
-    papers = dedupe([to_paper(w) for w in works])
+    min_year = int(os.environ.get("MIN_YEAR", "1995"))
+    excluded = set()
+    if os.path.exists("exclude.txt"):
+        with open("exclude.txt", encoding="utf-8") as f:
+            for line in f:
+                line = line.split("#", 1)[0].strip()
+                if line:
+                    excluded.add(line.rstrip("/").split("/")[-1])
+    papers = [to_paper(w) for w in works]
+    papers = [p for p in papers
+              if (p["year"] or 0) >= min_year and p["id"].split("/")[-1] not in excluded]
+    papers = dedupe(papers)
     print(f"{len(works)} works from OpenAlex, {len(papers)} after removing duplicates")
 
     # Safety check: never replace a good list with a broken, much shorter one.
@@ -208,6 +219,10 @@ def main():
             sys.exit(f"Only {len(papers)} papers now vs {old} before; not overwriting.")
 
     os.makedirs(OUT_DIR, exist_ok=True)
+    years = {p["year"] for p in papers if p["year"]}
+    for name in os.listdir(OUT_DIR):  # remove feeds for years that no longer have papers
+        if re.fullmatch(r"\d{4}\.xml", name) and int(name[:4]) not in years:
+            os.remove(os.path.join(OUT_DIR, name))
     write(os.path.join(OUT_DIR, "recent.xml"), rss("AE-SPM recent publications", papers[:RECENT_COUNT]))
     write(os.path.join(OUT_DIR, "all.xml"), rss("AE-SPM publications", papers))
     for year in sorted({p["year"] for p in papers if p["year"]}):
