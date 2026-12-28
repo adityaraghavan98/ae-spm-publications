@@ -65,6 +65,15 @@ def get_json(url, tries=5):
             req = urllib.request.Request(url, headers={"User-Agent": "ae-spm-publications-feed"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403):
+                sys.exit("OpenAlex refused the request (HTTP %d). Add a free OpenAlex API key "
+                         "as the repository secret OPENALEX_API_KEY "
+                         "(get one at https://openalex.org/settings/api)." % e.code)
+            if attempt == tries - 1:
+                raise
+            print(f"retrying after error: {e}", file=sys.stderr)
+            time.sleep(5 * (attempt + 1))
         except Exception as e:  # network hiccup or rate limit
             if attempt == tries - 1:
                 raise
